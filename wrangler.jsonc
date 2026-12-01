@@ -1,0 +1,14 @@
+{
+  "name": "adventi-kalendarium",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "adventi-kalendarium-db",
+      "database_id": "a570e99f-ee1c-42ca-82d0-88d4680253f0"
+    }
+  ]
+}
