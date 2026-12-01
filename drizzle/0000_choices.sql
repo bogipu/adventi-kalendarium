@@ -1,0 +1,1 @@
+CREATE TABLE choices (day INTEGER PRIMARY KEY, answer TEXT NOT NULL);
